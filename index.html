@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>طيّارة – نظام إدارة شركات السفر والسياحة</title>
+<meta name="claude:search" content="نظام محاسبة وإدارة لشركات السفر والسياحة بالعربية: التذاكر، المرتجعات، التأشيرات، الفنادق، الكروبات السياحية، التأمين، العملاء والموردون، الصناديق والقيود والتقارير. يشبه أنظمة ERP للمكاتب السياحية.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div id="login"><div class="lg">طيّارة<small>TAYYARA</small></div><h1>تسجيل الدخول</h1><p style="color:var(--mu)">ادخل إلى حسابك لإدارة الحجوزات والفواتير والتقارير.</p>
+<label>البريد الإلكتروني</label><input class="i" id="em" type="email"><label>كلمة المرور</label><input class="i" id="pw" type="password">
+<p><label style="font-weight:400"><input type="checkbox"> تذكّرني على هذا الجهاز</label></p><button class="b" style="width:100%;padding:16px" onclick="enter()">دخول إلى طيّارة</button>
+<div class="hero">نظام لإدارة شركات السفر والسياحة<br><small style="font-weight:400">Travel &amp; Tourism Management System</small></div></div>
+<div id="app" hidden><aside id="sb"></aside><header><button class="ib" onclick="$('#sb').classList.toggle('o')">☰</button><h4 id="tt"></h4><button class="ib" onclick="const k=(location.hash.slice(1)||'dash').split('-')[0];TOURS[k]?tour(k,1):toast('لا يوجد شرح لهذه الصفحة بعد')">?</button></header><main id="m"></main></div>
+<div id="ts"></div><div id="tr"></div><div id="md" class="md" hidden><div><h2 style="margin-top:0">أهلاً بيك بطيّارة</h2><p>تحب نعرّفك على النظام خطوة بخطوة، لو تفضل تجرّبه بنفسك؟</p><p style="color:var(--mu);font-size:13px">الأمثلة ثابتة. تنمسح إضافات التجربة كل ٢٤ ساعة.</p><button class="b" style="width:100%;margin-bottom:8px" onclick="$('#md').hidden=true;tourOn(1)">ابدأ الجولة مع التعليمات</button><button class="b2" style="width:100%" onclick="$('#md').hidden=true;tourOn(0)">استخدم النظام بدون تعليمات</button></div></div>
+<script src="js/app.js"></script></body></html>

@@ -5,8 +5,8 @@
 <link rel="stylesheet" href="css/style.css"></head><body>
 <div id="login"><img class="lgo" src="img/logo-dark.png" alt="طيّارة"><h1>تسجيل الدخول</h1><p>ادخل إلى حسابك لإدارة الحجوزات والفواتير والتقارير.</p>
 <label>البريد الإلكتروني</label><div class="f"><input class="i" id="em" type="email"><span data-i="mail"></span></div><label>كلمة المرور</label><div class="f"><input class="i" id="pw" type="password"><span data-i="lock"></span><span class="e" data-i="eye" onclick="const p=$('#pw');p.type=p.type=='password'?'text':'password'"></span></div>
-<p style="margin:22px 0 0"><label class="cb" style="font-weight:400;margin:0;font-size:19px"><input type="checkbox"> تذكّرني على هذا الجهاز</label></p><button class="b" onclick="enter()">دخول إلى طيّارة <span data-i="arrow" style="display:inline-flex"></span></button>
+<p style="margin:22px 0 0"><label class="cb" style="font-weight:400;margin:0;font-size:19px"><input type="checkbox"> تذكّرني على هذا الجهاز</label></p><button class="b" onclick="enter()">دخول إلى طيّارة <span data-i="arrow" style="display:inline-flex"></span></button><p style="text-align:center;margin:18px 0 0"><a style="color:var(--pr);font-weight:700;cursor:pointer" onclick="signup()">إنشاء حساب جديد</a></p>
 <img class="himg" src="img/login-hero.jpg" alt=""></div>
-<div id="app" hidden><aside id="sb"></aside><header></header><main id="m"></main></div>
+<div id="app" hidden><aside id="sb"></aside><header></header><div id="thm" hidden></div><main id="m"></main></div>
 <div id="ts"></div><div id="tr"></div><div id="md" class="md" hidden><div><h2 style="margin-top:0">أهلاً بيك بطيّارة</h2><p>تحب نعرّفك على النظام خطوة بخطوة، لو تفضل تجرّبه بنفسك؟</p><p style="color:var(--mu);font-size:13px">الأمثلة ثابتة. تنمسح إضافات التجربة كل ٢٤ ساعة.</p><button class="b" style="width:100%;margin-bottom:8px" onclick="$('#md').hidden=true;tourOn(1)"><span data-i="route" style="display:inline-flex"></span>ابدأ الجولة مع التعليمات</button><button class="b2" style="width:100%" onclick="$('#md').hidden=true;tourOn(0)">استخدم النظام بدون تعليمات</button></div></div>
-<script src="js/app.js"></script></body></html>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.js"></script><script src="js/config.js"></script><script src="js/app.js"></script></body></html>

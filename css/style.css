@@ -114,3 +114,16 @@ main{padding:14px 11px 24px}.bar{margin:0 -11px}
 .b.nv{background:var(--nv)}
 @media print{header,#sb,.np,.bar,#tr{display:none!important}body,main{background:#fff!important}main{padding:0!important}.pv{border-left:0;border-right:0;box-shadow:none}}
 .inv td,.inv th{padding:8px 6px}.inv td:last-child{white-space:nowrap}
+.hero.st{background:linear-gradient(135deg,#0a2d5c,#0b5a85)}.hero.st::before{display:none}
+.nt{background:#e9fbf3;border:1px solid #a7ebcf;color:#0b4f35;border-radius:14px;padding:14px;line-height:1.9;font-size:14px}.nt.w{background:#fff1e0;border-color:#fff1e0;color:#8a3b12;margin:12px 0}
+.dv{border:0;border-top:1px solid var(--bd);margin:18px 0}.b.gn{background:#067a55}
+.svr{display:flex;justify-content:space-between;gap:8px;background:#f3f8fd;border:1px solid var(--bd);border-radius:14px;padding:14px;margin:12px 0;font-size:14px}
+.cks{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.ck{display:flex;align-items:center;gap:6px;border:1px solid var(--bd);border-radius:14px;padding:8px 12px;margin:0;font-weight:600;font-size:14px}.lks{margin:6px 0 10px}.lks a{display:inline-block;margin-inline-end:14px;color:var(--pr);font-weight:700;font-size:14px;cursor:pointer}
+.b:disabled{opacity:.5}.tt td{font-weight:800;background:#eaf3fc}
+.sd{padding:0;border-top:4px solid var(--nv)}.sd>*{margin-left:16px;margin-right:16px}.sdh{margin:0!important;padding:16px;border-bottom:1px solid var(--bd)}.sdh h2{margin:6px 0 0;font-size:24px;color:var(--nv)}.sdh small{display:block;color:#64748b}.sdh img{height:36px}
+.sdp{padding:16px 0 4px}.sdp b{font-size:20px}.sdt{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--bd);border-top:3px solid var(--nv);margin-top:12px;margin-bottom:12px}.sdt div{padding:12px;border:1px solid var(--bd);font-size:12px}.sdt span{display:block;color:#64748b}.sdt b{font-size:18px}.sdt .gy{background:#f1f5f9}
+.sdm{border:1px solid var(--bd);overflow-x:auto}.sdmh{display:flex;justify-content:space-between;padding:10px 12px}.sdm table{width:100%;font-size:12px}
+.st2{}
+@media print{.hero{display:none!important}.c.sd{margin:0}}
+.pv.pay{border-top-color:#8a5d3b}.pv.pay .pva{border-right-color:#8a5d3b}
+.hero.st p{max-width:none;font-size:13px;margin-bottom:14px}

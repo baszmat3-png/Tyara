@@ -1,3 +1,3 @@
-// ضع هنا بيانات مشروع Supabase (Project Settings > API). اتركها فارغة للعمل بدون دخول سحابي.
-window.SB_URL='';
-window.SB_KEY='';
+// بيانات مشروع Supabase (المفتاح anon عام ومحمي بسياسات RLS)
+window.SB_URL='https://matmjscmabwbjzlynmxo.supabase.co';
+window.SB_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1hdG1qc2NtYWJ3Ymp6bHlubXhvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwNjI3MTIsImV4cCI6MjExMjYzODcxMn0.osWCzNtGdY06VTFART-TSevdhBEPPCzEq_DNoFUhm20';

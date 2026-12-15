@@ -148,3 +148,7 @@ main{padding:14px 11px 24px}.bar{margin:0 -11px}
 .ucd{margin:12px 0}.brw{display:grid;grid-template-columns:1fr;gap:6px;border:1px solid var(--bd);border-radius:14px;padding:12px;margin-top:10px}
 .lgr{border:1px solid var(--bd);border-radius:14px;padding:12px;margin-top:10px;line-height:1.8}.lgr .sp span{background:#eef4fb;border-radius:99px;padding:2px 12px;font-weight:700}
 .dv{border:0;border-top:1px solid var(--bd);margin:16px 0}
+
+/* compact list tables */
+.tw table{font-size:13px}.tw th{padding:12px 10px;font-size:13px;white-space:nowrap}.tw td{padding:10px;white-space:nowrap}
+.tw .bt{height:32px;padding:0 12px;font-size:12px;border-radius:10px}
